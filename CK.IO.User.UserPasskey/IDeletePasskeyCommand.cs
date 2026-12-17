@@ -11,7 +11,7 @@ namespace CK.IO.User.UserPasskey;
 /// the user has no other way to log in (no other row in <c>CK.vUserAuthProvider</c>).
 /// </para>
 /// </summary>
-public interface IDeletePasskeyCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
+public partial interface IDeletePasskeyCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
 {
     /// <summary>
     /// Gets or sets the passkey identifier. It must be one of the current user's passkeys.
