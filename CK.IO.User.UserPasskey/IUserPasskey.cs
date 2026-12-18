@@ -7,7 +7,7 @@ namespace CK.IO.User.UserPasskey;
 /// A passkey of a user, as listed by <see cref="IGetPasskeysQCommand"/>. Nothing here is a secret, but the credential
 /// identifier and the public key are not exposed: a passkey is designated by its <see cref="PasskeyId"/>.
 /// </summary>
-public interface IUserPasskey : IPoco
+public partial interface IUserPasskey : IPoco
 {
     /// <summary>
     /// Gets or sets the passkey identifier.

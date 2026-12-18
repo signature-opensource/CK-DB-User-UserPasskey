@@ -7,6 +7,6 @@ namespace CK.IO.User.UserPasskey;
 /// <summary>
 /// Lists the passkeys of the current user.
 /// </summary>
-public interface IGetPasskeysQCommand : ICommand<List<IUserPasskey>>, ICommandAuthNormal
+public partial interface IGetPasskeysQCommand : ICommand<List<IUserPasskey>>, ICommandAuthNormal
 {
 }

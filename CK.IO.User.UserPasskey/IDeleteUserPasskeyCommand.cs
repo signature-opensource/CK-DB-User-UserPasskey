@@ -16,7 +16,7 @@ namespace CK.IO.User.UserPasskey;
 /// the application's administration point.
 /// </para>
 /// </summary>
-public interface IDeleteUserPasskeyCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
+public partial interface IDeleteUserPasskeyCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical
 {
     /// <summary>
     /// Gets or sets the user that owns the passkey.
